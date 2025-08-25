@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>بوابة السفر - تواصل</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  
+    <nav class="navbar">
+      <div class="container inner">
+        <div class="brand"><div class="logo"></div> <span>بوابة السفر</span></div>
+        <div class="nav-links">
+          <a href="index.html">الرئيسية</a>
+          <a href="shop.html">السوق</a>
+          <a href="hotels.html">حجز الفنادق</a>
+          <a href="flights.html">حجز الرحلات</a>
+          <a href="destinations.html">الوجهات</a>
+          <a href="contact.html">تواصل</a>
+          <span class="cart-pill">🛒<span class="cart-count">0</span></span>
+          <button id="darkToggle">الوضع المظلم</button>
+        </div>
+      </div>
+    </nav>
+    
+  
+<section class="section container">
+  <h2>تواصل معنا</h2>
+  <p class="kicker">نرحب باستفساراتك واقتراحاتك.</p>
+  <form data-booking>
+    <div class="form-row">
+      <div><label>الاسم</label><input class="input" name="name" placeholder="اسمك الكامل" required></div>
+      <div><label>البريد الإلكتروني</label><input class="input" type="email" name="email" placeholder="you@example.com" required></div>
+    </div>
+    <div class="form-row">
+      <div style="grid-column:1/-1"><label>رسالتك</label><textarea class="input" name="message" rows="5" placeholder="اكتب رسالتك هنا..." required></textarea></div>
+    </div>
+    <div class="form-actions">
+      <button class="btn" type="submit">إرسال</button>
+      <a class="btn" href="mailto:support@example.com">التواصل عبر البريد</a>
+    </div>
+  </form>
+</section>
+
+  
+    <footer class="footer">
+      <div class="container inner">
+        <div>© 2025 جميع الحقوق محفوظة – بوابة السفر</div>
+        <div>بريد الدعم: support@example.com</div>
+      </div>
+    </footer>
+    <div class="toast"></div>
+    
+  <script src="app.js"></script>
+</body>
+</html>

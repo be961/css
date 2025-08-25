@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>بوابة السفر - السوق</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  
+    <nav class="navbar">
+      <div class="container inner">
+        <div class="brand"><div class="logo"></div> <span>بوابة السفر</span></div>
+        <div class="nav-links">
+          <a href="index.html">الرئيسية</a>
+          <a href="shop.html">السوق</a>
+          <a href="hotels.html">حجز الفنادق</a>
+          <a href="flights.html">حجز الرحلات</a>
+          <a href="destinations.html">الوجهات</a>
+          <a href="contact.html">تواصل</a>
+          <span class="cart-pill">🛒<span class="cart-count">0</span></span>
+          <button id="darkToggle">الوضع المظلم</button>
+        </div>
+      </div>
+    </nav>
+    
+  
+<div class="banner">خصومات تصل إلى 20% هذا الأسبوع على بعض المنتجات!</div>
+<section class="section container products">
+  <h2>الهدايا التذكارية</h2>
+  <div class="grid cols-3">
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1588361861040-4f3bfb9f2b43?q=80&w=1200&auto=format&fit=crop" alt="تمثال أثري صغير">
+      <div class="body">
+        <h3>تمثال أثري صغير</h3>
+        <p class="kicker">مجسم تراثي أنيق.</p>
+        <div class="price">250 ج.م</div>
+        <div class="actions">
+          <button class="btn" data-add='{"id":"statue1","name":"تمثال أثري صغير","price":250}'>أضف للسلة</button>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1524492449090-1a065fbd8b51?q=80&w=1200&auto=format&fit=crop" alt="تي شيرت مطبوع">
+      <div class="body">
+        <h3>تي شيرت مطبوع</h3>
+        <p class="kicker">قطن 100% برسمة سياحية.</p>
+        <div class="price">180 ج.م</div>
+        <div class="actions">
+          <button class="btn" data-add='{"id":"shirt1","name":"تي شيرت مطبوع","price":180}'>أضف للسلة</button>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1617196038431-5c93d3536bc3?q=80&w=1200&auto=format&fit=crop" alt="ميدالية مفاتيح">
+      <div class="body">
+        <h3>ميدالية مفاتيح</h3>
+        <p class="kicker">معدن مصقول كتذكار.</p>
+        <div class="price">70 ج.م</div>
+        <div class="actions">
+          <button class="btn" data-add='{"id":"keyring1","name":"ميدالية مفاتيح","price":70}'>أضف للسلة</button>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1519710164239-da123dc03ef4?q=80&w=1200&auto=format&fit=crop" alt="لوحة فنية">
+      <div class="body">
+        <h3>لوحة فنية مطبوعة</h3>
+        <p class="kicker">لتزيين منزلك بلمسة سياحية.</p>
+        <div class="price">400 ج.م</div>
+        <div class="actions">
+          <button class="btn" data-add='{"id":"poster1","name":"لوحة فنية مطبوعة","price":400}'>أضف للسلة</button>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1511556820780-d912e42b4980?q=80&w=1200&auto=format&fit=crop" alt="شنطة قماش">
+      <div class="body">
+        <h3>شنطة قماش مطبوعة</h3>
+        <p class="kicker">قماش متين، صديقة للبيئة.</p>
+        <div class="price">220 ج.م</div>
+        <div class="actions">
+          <button class="btn" data-add='{"id":"tote1","name":"شنطة قماش مطبوعة","price":220}'>أضف للسلة</button>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?q=80&w=1200&auto=format&fit=crop" alt="دفتر تذكاري">
+      <div class="body">
+        <h3>دفتر تذكاري</h3>
+        <p class="kicker">دوّن ذكريات الرحلة.</p>
+        <div class="price">95 ج.م</div>
+        <div class="actions">
+          <button class="btn" data-add='{"id":"notebook1","name":"دفتر تذكاري","price":95}'>أضف للسلة</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section container">
+  <h2>محتويات السلة</h2>
+  <div id="cart"></div>
+</section>
+
+<script>
+function renderCart(){
+  const target=document.getElementById('cart');
+  const items=getCart();
+  if(!items.length){ target.innerHTML='<p>السلة فارغة.</p>'; return; }
+  let html='<table class="table"><thead><tr><th>المنتج</th><th>السعر</th><th>الكمية</th><th>الإجمالي</th><th></th></tr></thead><tbody>';
+  items.forEach(i=>{
+    html+=\`<tr>
+      <td>\${i.name}</td>
+      <td>\${i.price} ج.م</td>
+      <td><input type="number" min="1" value="\${i.qty}" style="width:70px" oninput="updateQty('\${i.id}', parseInt(this.value||1))"/></td>
+      <td>\${i.price*i.qty} ج.م</td>
+      <td><button class="btn" onclick="removeFromCart('\${i.id}')">حذف</button></td>
+    </tr>\`;
+  });
+  html+=\`</tbody></table><div style="margin-top:10px;font-weight:700">الإجمالي: \${cartTotal()} ج.م</div>\`;
+  target.innerHTML=html;
+}
+document.addEventListener('DOMContentLoaded',renderCart);
+</script>
+
+  
+    <footer class="footer">
+      <div class="container inner">
+        <div>© 2025 جميع الحقوق محفوظة – بوابة السفر</div>
+        <div>بريد الدعم: support@example.com</div>
+      </div>
+    </footer>
+    <div class="toast"></div>
+    
+  <script src="app.js"></script>
+</body>
+</html>

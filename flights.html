@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>بوابة السفر - حجز الرحلات</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  
+    <nav class="navbar">
+      <div class="container inner">
+        <div class="brand"><div class="logo"></div> <span>بوابة السفر</span></div>
+        <div class="nav-links">
+          <a href="index.html">الرئيسية</a>
+          <a href="shop.html">السوق</a>
+          <a href="hotels.html">حجز الفنادق</a>
+          <a href="flights.html">حجز الرحلات</a>
+          <a href="destinations.html">الوجهات</a>
+          <a href="contact.html">تواصل</a>
+          <span class="cart-pill">🛒<span class="cart-count">0</span></span>
+          <button id="darkToggle">الوضع المظلم</button>
+        </div>
+      </div>
+    </nav>
+    
+  
+<section class="section container">
+  <h2>حجز الرحلات</h2>
+  <p class="kicker">ابحث عن أفضل عروض الطيران.</p>
+  <form data-booking class="section">
+    <div class="form-row">
+      <div><label>من</label><input class="input" name="from" placeholder="القاهرة" required></div>
+      <div><label>إلى</label><input class="input" name="to" placeholder="دبي" required></div>
+      <div><label>تاريخ السفر</label><input class="input" type="date" name="date" required></div>
+      <div><label>المسافرين</label><input class="input" type="number" name="pax" value="1" min="1" required></div>
+    </div>
+    <div class="form-actions">
+      <button class="btn" type="submit">بحث سريع</button>
+      <a class="btn" href="https://www.skyscanner.net" target="_blank" rel="noopener">فتح Skyscanner</a>
+      <a class="btn" href="https://www.google.com/travel/flights" target="_blank" rel="noopener">بحث Google Flights</a>
+    </div>
+  </form>
+
+  <table class="table">
+    <thead><tr><th>شركة الطيران</th><th>الوجهة</th><th>المدة</th><th>السعر التقريبي</th></tr></thead>
+    <tbody>
+      <tr><td>EgyptAir</td><td>القاهرة → دبي</td><td>3:15</td><td>من 5,500 ج.م</td></tr>
+      <tr><td>FlyDubai</td><td>القاهرة → دبي</td><td>3:20</td><td>من 4,900 ج.م</td></tr>
+      <tr><td>Turkish</td><td>القاهرة → إسطنبول</td><td>2:00</td><td>من 4,200 ج.م</td></tr>
+    </tbody>
+  </table>
+</section>
+
+  
+    <footer class="footer">
+      <div class="container inner">
+        <div>© 2025 جميع الحقوق محفوظة – بوابة السفر</div>
+        <div>بريد الدعم: support@example.com</div>
+      </div>
+    </footer>
+    <div class="toast"></div>
+    
+  <script src="app.js"></script>
+</body>
+</html>

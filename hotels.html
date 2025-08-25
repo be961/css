@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>بوابة السفر - حجز الفنادق</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  
+    <nav class="navbar">
+      <div class="container inner">
+        <div class="brand"><div class="logo"></div> <span>بوابة السفر</span></div>
+        <div class="nav-links">
+          <a href="index.html">الرئيسية</a>
+          <a href="shop.html">السوق</a>
+          <a href="hotels.html">حجز الفنادق</a>
+          <a href="flights.html">حجز الرحلات</a>
+          <a href="destinations.html">الوجهات</a>
+          <a href="contact.html">تواصل</a>
+          <span class="cart-pill">🛒<span class="cart-count">0</span></span>
+          <button id="darkToggle">الوضع المظلم</button>
+        </div>
+      </div>
+    </nav>
+    
+  
+<section class="section container">
+  <h2>حجز الفنادق</h2>
+  <p class="kicker">ابحث عن أفضل الأسعار والغرف المناسبة لك.</p>
+  <form data-booking class="section">
+    <div class="form-row">
+      <div><label>المدينة</label><input class="input" name="city" placeholder="القاهرة / دبي / إسطنبول" required></div>
+      <div><label>تاريخ الوصول</label><input class="input" type="date" name="checkin" required></div>
+      <div><label>تاريخ المغادرة</label><input class="input" type="date" name="checkout" required></div>
+      <div><label>الضيوف</label><input class="input" type="number" name="guests" value="2" min="1" required></div>
+    </div>
+    <div class="form-actions">
+      <button class="btn" type="submit">بحث سريع</button>
+      <a class="btn" href="https://www.booking.com" target="_blank" rel="noopener">فتح Booking.com</a>
+      <a class="btn" href="https://www.hotels.com" target="_blank" rel="noopener">فتح Hotels.com</a>
+    </div>
+  </form>
+
+  <div class="grid cols-3">
+    <div class="card"><img src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?q=80&w=1200&auto=format&fit=crop" alt=""><div class="body"><h3>منتجع شاطئي</h3><p class="kicker">ابتداءً من 1,800 ج.م لليلة</p></div></div>
+    <div class="card"><img src="https://images.unsplash.com/photo-1496412705862-e0088f16f791?q=80&w=1200&auto=format&fit=crop" alt=""><div class="body"><h3>فندق وسط المدينة</h3><p class="kicker">ابتداءً من 1,200 ج.م لليلة</p></div></div>
+    <div class="card"><img src="https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?q=80&w=1200&auto=format&fit=crop" alt=""><div class="body"><h3>أجنحة فاخرة</h3><p class="kicker">ابتداءً من 3,200 ج.م لليلة</p></div></div>
+  </div>
+</section>
+
+  
+    <footer class="footer">
+      <div class="container inner">
+        <div>© 2025 جميع الحقوق محفوظة – بوابة السفر</div>
+        <div>بريد الدعم: support@example.com</div>
+      </div>
+    </footer>
+    <div class="toast"></div>
+    
+  <script src="app.js"></script>
+</body>
+</html>
